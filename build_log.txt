@@ -1,0 +1,636 @@
+
+> leadestate@0.1.0 build
+> next build
+
+▲ Next.js 16.2.4 (Turbopack)
+
+  Creating an optimized production build ...
+
+> Build error occurred
+Error: Turbopack build failed with 22 errors:
+./src/app/blog/%5Bslug%5D/page.tsx:7:1
+Export Facebook doesn't exist in target module
+  [90m 5 |[0m ...[36mfrom[0m [32m"@/components/Footer"[0m;
+  [90m 6 |[0m ...n } [36mfrom[0m [32m"framer-motion"[0m;
+[31m[1m>[0m [90m 7 |[0m ...[33mdar[0m, [33mUser[0m, [33mArrowLeft[0m, [33mShare2[0m, [33mFacebook[0m, [33mTwitter[0m, [33mLinkedin[0m } [36mfrom[0m [32m"l...[0m
+  [90m   |[0m    [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m 8 |[0m ...[36mom[0m [32m"next/link"[0m;
+  [90m 9 |[0m ...und } [36mfrom[0m [32m"next/navigation"[0m;
+  [90m10 |[0m ...
+
+The export Facebook was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.js [app-client] (ecmascript).
+Did you mean to import Webhook?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./src/app/blog/%5Bslug%5D/page.tsx [Client Component Browser]
+    ./src/app/blog/%5Bslug%5D/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/blog/%5Bslug%5D/page.tsx [Client Component SSR]
+    ./src/app/blog/%5Bslug%5D/page.tsx [Server Component]
+
+
+./src/app/blog/%5Bslug%5D/page.tsx:7:1
+Export Facebook doesn't exist in target module
+  [90m 5 |[0m ...[36mfrom[0m [32m"@/components/Footer"[0m;
+  [90m 6 |[0m ...n } [36mfrom[0m [32m"framer-motion"[0m;
+[31m[1m>[0m [90m 7 |[0m ...[33mdar[0m, [33mUser[0m, [33mArrowLeft[0m, [33mShare2[0m, [33mFacebook[0m, [33mTwitter[0m, [33mLinkedin[0m } [36mfrom[0m [32m"l...[0m
+  [90m   |[0m    [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m 8 |[0m ...[36mom[0m [32m"next/link"[0m;
+  [90m 9 |[0m ...und } [36mfrom[0m [32m"next/navigation"[0m;
+  [90m10 |[0m ...
+
+The export Facebook was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.js [app-ssr] (ecmascript).
+Did you mean to import Webhook?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./src/app/blog/%5Bslug%5D/page.tsx [Client Component Browser]
+    ./src/app/blog/%5Bslug%5D/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/blog/%5Bslug%5D/page.tsx [Client Component SSR]
+    ./src/app/blog/%5Bslug%5D/page.tsx [Server Component]
+
+
+./src/app/services/[id]/page.tsx:7:1
+Export Facebook doesn't exist in target module
+  [90m 5 |[0m [36mimport[0m [33mFooter[0m [36mfrom[0m [32m"@/components/Footer"[0m;
+  [90m 6 |[0m [36mimport[0m { motion } [36mfrom[0m [32m"framer-motion"[0m;
+[31m[1m>[0m [90m 7 |[0m [36mimport[0m { 
+  [90m   |[0m [31m[1m^^^^^^^^[0m
+[31m[1m>[0m [90m 8 |[0m   [33mSearch[0m, [33mFacebook[0m, [33mLayout[0m, [33mVideo[0m, [33mTarget[0m, [33mShoppingBag[0m, 
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m 9 |[0m   [33mCheckCircle2[0m, [33mArrowRight[0m, [33mTrendingUp[0m, [33mBarChart3[0m, [33mZap[0m 
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m10 |[0m } [36mfrom[0m [32m"lucide-react"[0m;
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m11 |[0m [36mimport[0m [33mLink[0m [36mfrom[0m [32m"next/link"[0m;
+  [90m12 |[0m [36mimport[0m { notFound } [36mfrom[0m [32m"next/navigation"[0m;
+  [90m13 |[0m
+
+The export Facebook was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.js [app-client] (ecmascript).
+Did you mean to import Webhook?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./src/app/services/[id]/page.tsx [Client Component Browser]
+    ./src/app/services/[id]/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/services/[id]/page.tsx [Client Component SSR]
+    ./src/app/services/[id]/page.tsx [Server Component]
+
+
+./src/app/services/[id]/page.tsx:7:1
+Export Facebook doesn't exist in target module
+  [90m 5 |[0m [36mimport[0m [33mFooter[0m [36mfrom[0m [32m"@/components/Footer"[0m;
+  [90m 6 |[0m [36mimport[0m { motion } [36mfrom[0m [32m"framer-motion"[0m;
+[31m[1m>[0m [90m 7 |[0m [36mimport[0m { 
+  [90m   |[0m [31m[1m^^^^^^^^[0m
+[31m[1m>[0m [90m 8 |[0m   [33mSearch[0m, [33mFacebook[0m, [33mLayout[0m, [33mVideo[0m, [33mTarget[0m, [33mShoppingBag[0m, 
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m 9 |[0m   [33mCheckCircle2[0m, [33mArrowRight[0m, [33mTrendingUp[0m, [33mBarChart3[0m, [33mZap[0m 
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m10 |[0m } [36mfrom[0m [32m"lucide-react"[0m;
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m11 |[0m [36mimport[0m [33mLink[0m [36mfrom[0m [32m"next/link"[0m;
+  [90m12 |[0m [36mimport[0m { notFound } [36mfrom[0m [32m"next/navigation"[0m;
+  [90m13 |[0m
+
+The export Facebook was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.js [app-ssr] (ecmascript).
+Did you mean to import Webhook?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./src/app/services/[id]/page.tsx [Client Component Browser]
+    ./src/app/services/[id]/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/services/[id]/page.tsx [Client Component SSR]
+    ./src/app/services/[id]/page.tsx [Server Component]
+
+
+./src/components/Footer.tsx:3:1
+Export Facebook doesn't exist in target module
+  [90m1 |[0m ...[33mt[0m [36mfrom[0m [32m"react"[0m;
+  [90m2 |[0m ... [36mfrom[0m [32m"next/link"[0m;
+[31m[1m>[0m [90m3 |[0m ...[33mcebook[0m, [33mInstagram[0m, [33mLinkedin[0m, [33mTwitter[0m, [33mMail[0m, [33mPhone[0m, [33mMapPin[0m } [36mfrom[0m [32m"lu...[0m
+  [90m  |[0m    [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m4 |[0m ...
+  [90m5 |[0m ...rLinks = {
+  [90m6 |[0m ... [
+
+The export Facebook was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.js [app-client] (ecmascript).
+Did you mean to import Webhook?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Server Component:
+    ./src/components/Footer.tsx
+    ./src/app/page.tsx
+
+  Client Component Browser:
+    ./src/components/Footer.tsx [Client Component Browser]
+    ./src/app/services/[id]/page.tsx [Client Component Browser]
+    ./src/app/services/[id]/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/components/Footer.tsx [Client Component SSR]
+    ./src/app/services/[id]/page.tsx [Client Component SSR]
+    ./src/app/services/[id]/page.tsx [Server Component]
+
+
+./src/components/Footer.tsx:3:1
+Export Facebook doesn't exist in target module
+  [90m1 |[0m ...[33mt[0m [36mfrom[0m [32m"react"[0m;
+  [90m2 |[0m ... [36mfrom[0m [32m"next/link"[0m;
+[31m[1m>[0m [90m3 |[0m ...[33mcebook[0m, [33mInstagram[0m, [33mLinkedin[0m, [33mTwitter[0m, [33mMail[0m, [33mPhone[0m, [33mMapPin[0m } [36mfrom[0m [32m"lu...[0m
+  [90m  |[0m    [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m4 |[0m ...
+  [90m5 |[0m ...rLinks = {
+  [90m6 |[0m ... [
+
+The export Facebook was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.js [app-rsc] (ecmascript).
+Did you mean to import Webhook?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Server Component:
+    ./src/components/Footer.tsx
+    ./src/app/page.tsx
+
+  Client Component Browser:
+    ./src/components/Footer.tsx [Client Component Browser]
+    ./src/app/services/[id]/page.tsx [Client Component Browser]
+    ./src/app/services/[id]/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/components/Footer.tsx [Client Component SSR]
+    ./src/app/services/[id]/page.tsx [Client Component SSR]
+    ./src/app/services/[id]/page.tsx [Server Component]
+
+
+./src/components/Footer.tsx:3:1
+Export Facebook doesn't exist in target module
+  [90m1 |[0m ...[33mt[0m [36mfrom[0m [32m"react"[0m;
+  [90m2 |[0m ... [36mfrom[0m [32m"next/link"[0m;
+[31m[1m>[0m [90m3 |[0m ...[33mcebook[0m, [33mInstagram[0m, [33mLinkedin[0m, [33mTwitter[0m, [33mMail[0m, [33mPhone[0m, [33mMapPin[0m } [36mfrom[0m [32m"lu...[0m
+  [90m  |[0m    [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m4 |[0m ...
+  [90m5 |[0m ...rLinks = {
+  [90m6 |[0m ... [
+
+The export Facebook was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.js [app-ssr] (ecmascript).
+Did you mean to import Webhook?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Server Component:
+    ./src/components/Footer.tsx
+    ./src/app/page.tsx
+
+  Client Component Browser:
+    ./src/components/Footer.tsx [Client Component Browser]
+    ./src/app/services/[id]/page.tsx [Client Component Browser]
+    ./src/app/services/[id]/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/components/Footer.tsx [Client Component SSR]
+    ./src/app/services/[id]/page.tsx [Client Component SSR]
+    ./src/app/services/[id]/page.tsx [Server Component]
+
+
+./src/components/ServicesOverview.tsx:5:1
+Export Facebook doesn't exist in target module
+  [90m3 |[0m ...[36mom[0m [32m"react"[0m;
+  [90m4 |[0m ... } [36mfrom[0m [32m"framer-motion"[0m;
+[31m[1m>[0m [90m5 |[0m ..., [33mFacebook[0m, [33mLayout[0m, [33mVideo[0m, [33mTarget[0m, [33mShoppingBag[0m, [33mArrowUpRight[0m } [36mfrom[0m [32m...[0m
+  [90m  |[0m    [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m6 |[0m ...[36mm[0m [32m"next/link"[0m;
+  [90m7 |[0m ...
+  [90m8 |[0m ...= [
+
+The export Facebook was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.js [app-client] (ecmascript).
+Did you mean to import Webhook?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./src/components/ServicesOverview.tsx
+    ./src/app/page.tsx
+
+
+./src/components/ServicesOverview.tsx:5:1
+Export Facebook doesn't exist in target module
+  [90m3 |[0m ...[36mom[0m [32m"react"[0m;
+  [90m4 |[0m ... } [36mfrom[0m [32m"framer-motion"[0m;
+[31m[1m>[0m [90m5 |[0m ..., [33mFacebook[0m, [33mLayout[0m, [33mVideo[0m, [33mTarget[0m, [33mShoppingBag[0m, [33mArrowUpRight[0m } [36mfrom[0m [32m...[0m
+  [90m  |[0m    [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m6 |[0m ...[36mm[0m [32m"next/link"[0m;
+  [90m7 |[0m ...
+  [90m8 |[0m ...= [
+
+The export Facebook was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.js [app-ssr] (ecmascript).
+Did you mean to import Webhook?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./src/components/ServicesOverview.tsx
+    ./src/app/page.tsx
+
+
+./src/components/Footer.tsx:3:1
+Export Instagram doesn't exist in target module
+  [90m1 |[0m ...[33mt[0m [36mfrom[0m [32m"react"[0m;
+  [90m2 |[0m ... [36mfrom[0m [32m"next/link"[0m;
+[31m[1m>[0m [90m3 |[0m ...[33mcebook[0m, [33mInstagram[0m, [33mLinkedin[0m, [33mTwitter[0m, [33mMail[0m, [33mPhone[0m, [33mMapPin[0m } [36mfrom[0m [32m"lu...[0m
+  [90m  |[0m    [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m4 |[0m ...
+  [90m5 |[0m ...rLinks = {
+  [90m6 |[0m ... [
+
+The export Instagram was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.js [app-client] (ecmascript).
+Did you mean to import Star?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Server Component:
+    ./src/components/Footer.tsx
+    ./src/app/page.tsx
+
+  Client Component Browser:
+    ./src/components/Footer.tsx [Client Component Browser]
+    ./src/app/services/[id]/page.tsx [Client Component Browser]
+    ./src/app/services/[id]/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/components/Footer.tsx [Client Component SSR]
+    ./src/app/services/[id]/page.tsx [Client Component SSR]
+    ./src/app/services/[id]/page.tsx [Server Component]
+
+
+./src/components/Footer.tsx:3:1
+Export Instagram doesn't exist in target module
+  [90m1 |[0m ...[33mt[0m [36mfrom[0m [32m"react"[0m;
+  [90m2 |[0m ... [36mfrom[0m [32m"next/link"[0m;
+[31m[1m>[0m [90m3 |[0m ...[33mcebook[0m, [33mInstagram[0m, [33mLinkedin[0m, [33mTwitter[0m, [33mMail[0m, [33mPhone[0m, [33mMapPin[0m } [36mfrom[0m [32m"lu...[0m
+  [90m  |[0m    [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m4 |[0m ...
+  [90m5 |[0m ...rLinks = {
+  [90m6 |[0m ... [
+
+The export Instagram was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.js [app-rsc] (ecmascript).
+Did you mean to import Star?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Server Component:
+    ./src/components/Footer.tsx
+    ./src/app/page.tsx
+
+  Client Component Browser:
+    ./src/components/Footer.tsx [Client Component Browser]
+    ./src/app/services/[id]/page.tsx [Client Component Browser]
+    ./src/app/services/[id]/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/components/Footer.tsx [Client Component SSR]
+    ./src/app/services/[id]/page.tsx [Client Component SSR]
+    ./src/app/services/[id]/page.tsx [Server Component]
+
+
+./src/components/Footer.tsx:3:1
+Export Instagram doesn't exist in target module
+  [90m1 |[0m ...[33mt[0m [36mfrom[0m [32m"react"[0m;
+  [90m2 |[0m ... [36mfrom[0m [32m"next/link"[0m;
+[31m[1m>[0m [90m3 |[0m ...[33mcebook[0m, [33mInstagram[0m, [33mLinkedin[0m, [33mTwitter[0m, [33mMail[0m, [33mPhone[0m, [33mMapPin[0m } [36mfrom[0m [32m"lu...[0m
+  [90m  |[0m    [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m4 |[0m ...
+  [90m5 |[0m ...rLinks = {
+  [90m6 |[0m ... [
+
+The export Instagram was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.js [app-ssr] (ecmascript).
+Did you mean to import Star?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Server Component:
+    ./src/components/Footer.tsx
+    ./src/app/page.tsx
+
+  Client Component Browser:
+    ./src/components/Footer.tsx [Client Component Browser]
+    ./src/app/services/[id]/page.tsx [Client Component Browser]
+    ./src/app/services/[id]/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/components/Footer.tsx [Client Component SSR]
+    ./src/app/services/[id]/page.tsx [Client Component SSR]
+    ./src/app/services/[id]/page.tsx [Server Component]
+
+
+./src/app/blog/%5Bslug%5D/page.tsx:7:1
+Export Linkedin doesn't exist in target module
+  [90m 5 |[0m ...[36mfrom[0m [32m"@/components/Footer"[0m;
+  [90m 6 |[0m ...n } [36mfrom[0m [32m"framer-motion"[0m;
+[31m[1m>[0m [90m 7 |[0m ...[33mdar[0m, [33mUser[0m, [33mArrowLeft[0m, [33mShare2[0m, [33mFacebook[0m, [33mTwitter[0m, [33mLinkedin[0m } [36mfrom[0m [32m"l...[0m
+  [90m   |[0m    [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m 8 |[0m ...[36mom[0m [32m"next/link"[0m;
+  [90m 9 |[0m ...und } [36mfrom[0m [32m"next/navigation"[0m;
+  [90m10 |[0m ...
+
+The export Linkedin was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.js [app-client] (ecmascript).
+Did you mean to import Link?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./src/app/blog/%5Bslug%5D/page.tsx [Client Component Browser]
+    ./src/app/blog/%5Bslug%5D/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/blog/%5Bslug%5D/page.tsx [Client Component SSR]
+    ./src/app/blog/%5Bslug%5D/page.tsx [Server Component]
+
+
+./src/app/blog/%5Bslug%5D/page.tsx:7:1
+Export Linkedin doesn't exist in target module
+  [90m 5 |[0m ...[36mfrom[0m [32m"@/components/Footer"[0m;
+  [90m 6 |[0m ...n } [36mfrom[0m [32m"framer-motion"[0m;
+[31m[1m>[0m [90m 7 |[0m ...[33mdar[0m, [33mUser[0m, [33mArrowLeft[0m, [33mShare2[0m, [33mFacebook[0m, [33mTwitter[0m, [33mLinkedin[0m } [36mfrom[0m [32m"l...[0m
+  [90m   |[0m    [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m 8 |[0m ...[36mom[0m [32m"next/link"[0m;
+  [90m 9 |[0m ...und } [36mfrom[0m [32m"next/navigation"[0m;
+  [90m10 |[0m ...
+
+The export Linkedin was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.js [app-ssr] (ecmascript).
+Did you mean to import Link?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./src/app/blog/%5Bslug%5D/page.tsx [Client Component Browser]
+    ./src/app/blog/%5Bslug%5D/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/blog/%5Bslug%5D/page.tsx [Client Component SSR]
+    ./src/app/blog/%5Bslug%5D/page.tsx [Server Component]
+
+
+./src/components/Footer.tsx:3:1
+Export Linkedin doesn't exist in target module
+  [90m1 |[0m ...[33mt[0m [36mfrom[0m [32m"react"[0m;
+  [90m2 |[0m ... [36mfrom[0m [32m"next/link"[0m;
+[31m[1m>[0m [90m3 |[0m ...[33mcebook[0m, [33mInstagram[0m, [33mLinkedin[0m, [33mTwitter[0m, [33mMail[0m, [33mPhone[0m, [33mMapPin[0m } [36mfrom[0m [32m"lu...[0m
+  [90m  |[0m    [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m4 |[0m ...
+  [90m5 |[0m ...rLinks = {
+  [90m6 |[0m ... [
+
+The export Linkedin was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.js [app-client] (ecmascript).
+Did you mean to import Link?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Server Component:
+    ./src/components/Footer.tsx
+    ./src/app/page.tsx
+
+  Client Component Browser:
+    ./src/components/Footer.tsx [Client Component Browser]
+    ./src/app/services/[id]/page.tsx [Client Component Browser]
+    ./src/app/services/[id]/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/components/Footer.tsx [Client Component SSR]
+    ./src/app/services/[id]/page.tsx [Client Component SSR]
+    ./src/app/services/[id]/page.tsx [Server Component]
+
+
+./src/components/Footer.tsx:3:1
+Export Linkedin doesn't exist in target module
+  [90m1 |[0m ...[33mt[0m [36mfrom[0m [32m"react"[0m;
+  [90m2 |[0m ... [36mfrom[0m [32m"next/link"[0m;
+[31m[1m>[0m [90m3 |[0m ...[33mcebook[0m, [33mInstagram[0m, [33mLinkedin[0m, [33mTwitter[0m, [33mMail[0m, [33mPhone[0m, [33mMapPin[0m } [36mfrom[0m [32m"lu...[0m
+  [90m  |[0m    [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m4 |[0m ...
+  [90m5 |[0m ...rLinks = {
+  [90m6 |[0m ... [
+
+The export Linkedin was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.js [app-rsc] (ecmascript).
+Did you mean to import Link?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Server Component:
+    ./src/components/Footer.tsx
+    ./src/app/page.tsx
+
+  Client Component Browser:
+    ./src/components/Footer.tsx [Client Component Browser]
+    ./src/app/services/[id]/page.tsx [Client Component Browser]
+    ./src/app/services/[id]/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/components/Footer.tsx [Client Component SSR]
+    ./src/app/services/[id]/page.tsx [Client Component SSR]
+    ./src/app/services/[id]/page.tsx [Server Component]
+
+
+./src/components/Footer.tsx:3:1
+Export Linkedin doesn't exist in target module
+  [90m1 |[0m ...[33mt[0m [36mfrom[0m [32m"react"[0m;
+  [90m2 |[0m ... [36mfrom[0m [32m"next/link"[0m;
+[31m[1m>[0m [90m3 |[0m ...[33mcebook[0m, [33mInstagram[0m, [33mLinkedin[0m, [33mTwitter[0m, [33mMail[0m, [33mPhone[0m, [33mMapPin[0m } [36mfrom[0m [32m"lu...[0m
+  [90m  |[0m    [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m4 |[0m ...
+  [90m5 |[0m ...rLinks = {
+  [90m6 |[0m ... [
+
+The export Linkedin was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.js [app-ssr] (ecmascript).
+Did you mean to import Link?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Server Component:
+    ./src/components/Footer.tsx
+    ./src/app/page.tsx
+
+  Client Component Browser:
+    ./src/components/Footer.tsx [Client Component Browser]
+    ./src/app/services/[id]/page.tsx [Client Component Browser]
+    ./src/app/services/[id]/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/components/Footer.tsx [Client Component SSR]
+    ./src/app/services/[id]/page.tsx [Client Component SSR]
+    ./src/app/services/[id]/page.tsx [Server Component]
+
+
+./src/app/blog/%5Bslug%5D/page.tsx:7:1
+Export Twitter doesn't exist in target module
+  [90m 5 |[0m ...[36mfrom[0m [32m"@/components/Footer"[0m;
+  [90m 6 |[0m ...n } [36mfrom[0m [32m"framer-motion"[0m;
+[31m[1m>[0m [90m 7 |[0m ...[33mdar[0m, [33mUser[0m, [33mArrowLeft[0m, [33mShare2[0m, [33mFacebook[0m, [33mTwitter[0m, [33mLinkedin[0m } [36mfrom[0m [32m"l...[0m
+  [90m   |[0m    [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m 8 |[0m ...[36mom[0m [32m"next/link"[0m;
+  [90m 9 |[0m ...und } [36mfrom[0m [32m"next/navigation"[0m;
+  [90m10 |[0m ...
+
+The export Twitter was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.js [app-client] (ecmascript).
+Did you mean to import Timer?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./src/app/blog/%5Bslug%5D/page.tsx [Client Component Browser]
+    ./src/app/blog/%5Bslug%5D/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/blog/%5Bslug%5D/page.tsx [Client Component SSR]
+    ./src/app/blog/%5Bslug%5D/page.tsx [Server Component]
+
+
+./src/app/blog/%5Bslug%5D/page.tsx:7:1
+Export Twitter doesn't exist in target module
+  [90m 5 |[0m ...[36mfrom[0m [32m"@/components/Footer"[0m;
+  [90m 6 |[0m ...n } [36mfrom[0m [32m"framer-motion"[0m;
+[31m[1m>[0m [90m 7 |[0m ...[33mdar[0m, [33mUser[0m, [33mArrowLeft[0m, [33mShare2[0m, [33mFacebook[0m, [33mTwitter[0m, [33mLinkedin[0m } [36mfrom[0m [32m"l...[0m
+  [90m   |[0m    [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m 8 |[0m ...[36mom[0m [32m"next/link"[0m;
+  [90m 9 |[0m ...und } [36mfrom[0m [32m"next/navigation"[0m;
+  [90m10 |[0m ...
+
+The export Twitter was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.js [app-ssr] (ecmascript).
+Did you mean to import Timer?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./src/app/blog/%5Bslug%5D/page.tsx [Client Component Browser]
+    ./src/app/blog/%5Bslug%5D/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/blog/%5Bslug%5D/page.tsx [Client Component SSR]
+    ./src/app/blog/%5Bslug%5D/page.tsx [Server Component]
+
+
+./src/components/Footer.tsx:3:1
+Export Twitter doesn't exist in target module
+  [90m1 |[0m ...[33mt[0m [36mfrom[0m [32m"react"[0m;
+  [90m2 |[0m ... [36mfrom[0m [32m"next/link"[0m;
+[31m[1m>[0m [90m3 |[0m ...[33mcebook[0m, [33mInstagram[0m, [33mLinkedin[0m, [33mTwitter[0m, [33mMail[0m, [33mPhone[0m, [33mMapPin[0m } [36mfrom[0m [32m"lu...[0m
+  [90m  |[0m    [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m4 |[0m ...
+  [90m5 |[0m ...rLinks = {
+  [90m6 |[0m ... [
+
+The export Twitter was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.js [app-client] (ecmascript).
+Did you mean to import Timer?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Server Component:
+    ./src/components/Footer.tsx
+    ./src/app/page.tsx
+
+  Client Component Browser:
+    ./src/components/Footer.tsx [Client Component Browser]
+    ./src/app/services/[id]/page.tsx [Client Component Browser]
+    ./src/app/services/[id]/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/components/Footer.tsx [Client Component SSR]
+    ./src/app/services/[id]/page.tsx [Client Component SSR]
+    ./src/app/services/[id]/page.tsx [Server Component]
+
+
+./src/components/Footer.tsx:3:1
+Export Twitter doesn't exist in target module
+  [90m1 |[0m ...[33mt[0m [36mfrom[0m [32m"react"[0m;
+  [90m2 |[0m ... [36mfrom[0m [32m"next/link"[0m;
+[31m[1m>[0m [90m3 |[0m ...[33mcebook[0m, [33mInstagram[0m, [33mLinkedin[0m, [33mTwitter[0m, [33mMail[0m, [33mPhone[0m, [33mMapPin[0m } [36mfrom[0m [32m"lu...[0m
+  [90m  |[0m    [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m4 |[0m ...
+  [90m5 |[0m ...rLinks = {
+  [90m6 |[0m ... [
+
+The export Twitter was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.js [app-rsc] (ecmascript).
+Did you mean to import Timer?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Server Component:
+    ./src/components/Footer.tsx
+    ./src/app/page.tsx
+
+  Client Component Browser:
+    ./src/components/Footer.tsx [Client Component Browser]
+    ./src/app/services/[id]/page.tsx [Client Component Browser]
+    ./src/app/services/[id]/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/components/Footer.tsx [Client Component SSR]
+    ./src/app/services/[id]/page.tsx [Client Component SSR]
+    ./src/app/services/[id]/page.tsx [Server Component]
+
+
+./src/components/Footer.tsx:3:1
+Export Twitter doesn't exist in target module
+  [90m1 |[0m ...[33mt[0m [36mfrom[0m [32m"react"[0m;
+  [90m2 |[0m ... [36mfrom[0m [32m"next/link"[0m;
+[31m[1m>[0m [90m3 |[0m ...[33mcebook[0m, [33mInstagram[0m, [33mLinkedin[0m, [33mTwitter[0m, [33mMail[0m, [33mPhone[0m, [33mMapPin[0m } [36mfrom[0m [32m"lu...[0m
+  [90m  |[0m    [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m4 |[0m ...
+  [90m5 |[0m ...rLinks = {
+  [90m6 |[0m ... [
+
+The export Twitter was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.js [app-ssr] (ecmascript).
+Did you mean to import Timer?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Server Component:
+    ./src/components/Footer.tsx
+    ./src/app/page.tsx
+
+  Client Component Browser:
+    ./src/components/Footer.tsx [Client Component Browser]
+    ./src/app/services/[id]/page.tsx [Client Component Browser]
+    ./src/app/services/[id]/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/components/Footer.tsx [Client Component SSR]
+    ./src/app/services/[id]/page.tsx [Client Component SSR]
+    ./src/app/services/[id]/page.tsx [Server Component]
+
+
+    at <unknown> (./src/app/blog/%5Bslug%5D/page.tsx:7:1)
+    at <unknown> (./src/app/blog/%5Bslug%5D/page.tsx:7:1)
+    at <unknown> (./src/app/services/[id]/page.tsx:7:1)
+    at <unknown> (./src/app/services/[id]/page.tsx:7:1)
+    at <unknown> (./src/components/Footer.tsx:3:1)
+    at <unknown> (./src/components/Footer.tsx:3:1)
+    at <unknown> (./src/components/Footer.tsx:3:1)
+    at <unknown> (./src/components/ServicesOverview.tsx:5:1)
+    at <unknown> (./src/components/ServicesOverview.tsx:5:1)
+    at <unknown> (./src/components/Footer.tsx:3:1)
+    at <unknown> (./src/components/Footer.tsx:3:1)
+    at <unknown> (./src/components/Footer.tsx:3:1)
+    at <unknown> (./src/app/blog/%5Bslug%5D/page.tsx:7:1)
+    at <unknown> (./src/app/blog/%5Bslug%5D/page.tsx:7:1)
+    at <unknown> (./src/components/Footer.tsx:3:1)
+    at <unknown> (./src/components/Footer.tsx:3:1)
+    at <unknown> (./src/components/Footer.tsx:3:1)
+    at <unknown> (./src/app/blog/%5Bslug%5D/page.tsx:7:1)
+    at <unknown> (./src/app/blog/%5Bslug%5D/page.tsx:7:1)
+    at <unknown> (./src/components/Footer.tsx:3:1)
+    at <unknown> (./src/components/Footer.tsx:3:1)
+    at <unknown> (./src/components/Footer.tsx:3:1)
